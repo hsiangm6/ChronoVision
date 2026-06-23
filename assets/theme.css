@@ -1,0 +1,72 @@
+/* ChronoVision — Museum Archive theme */
+
+:root {
+  --cv-ink: #1a2e1a;
+  --cv-parchment: #f4ede4;
+  --cv-gold: #c9a962;
+  --cv-amber: #d4a574;
+  --cv-shadow: rgba(26, 46, 26, 0.12);
+}
+
+.gradio-container {
+  font-family: "Noto Sans TC", "Microsoft JhengHei", "Segoe UI", sans-serif !important;
+  background: linear-gradient(165deg, #f8f3ec 0%, #efe4d4 45%, #e8dcc8 100%) !important;
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+}
+
+.cv-header {
+  text-align: center;
+  padding: 1.5rem 1rem 0.5rem;
+}
+
+.cv-header h1 {
+  font-family: Georgia, "Times New Roman", "Noto Serif TC", serif !important;
+  color: var(--cv-ink) !important;
+  font-size: 2.4rem !important;
+  margin: 0 !important;
+  letter-spacing: 0.04em;
+}
+
+.cv-header p {
+  color: #5c4f3a !important;
+  font-size: 1rem !important;
+  margin-top: 0.35rem !important;
+}
+
+.cv-panel, .cv-gallery {
+  background: rgba(255, 252, 247, 0.88) !important;
+  border: 1px solid rgba(201, 169, 98, 0.35) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 8px 24px var(--cv-shadow) !important;
+  padding: 1rem !important;
+}
+
+.cv-frame .image-container {
+  border: 3px solid var(--cv-gold) !important;
+  border-radius: 8px !important;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.5), 0 4px 16px var(--cv-shadow) !important;
+  background: #faf6f0 !important;
+}
+
+button.primary {
+  background: linear-gradient(135deg, var(--cv-ink), #2d4a2d) !important;
+  border: 1px solid var(--cv-gold) !important;
+  color: var(--cv-parchment) !important;
+  font-weight: 600 !important;
+  border-radius: 8px !important;
+}
+
+button.primary:hover {
+  background: linear-gradient(135deg, #243d24, var(--cv-ink)) !important;
+  box-shadow: 0 4px 12px var(--cv-shadow) !important;
+}
+
+label span, .gr-form > .block > .wrap > label span {
+  color: var(--cv-ink) !important;
+  font-weight: 500 !important;
+}
+
+footer {
+  display: none !important;
+}

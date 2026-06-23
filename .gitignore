@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+*.egg-info/
+dist/
+build/
+.DS_Store
+models/
+assets/outputs/
+/datasets
+314831005_HW7.mp4
+314831005_HW7.txt

@@ -1,0 +1,33 @@
+[project]
+name = "chronovision"
+version = "0.1.0"
+description = "ChronoVision — 歷史行旅視角轉化器（LLM + Diffusion）"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "accelerate>=1.14.0",
+    "bitsandbytes>=0.49.2",
+    "diffusers>=0.38.0",
+    "gradio>=6.19.0",
+    "huggingface-hub>=1.20.1",
+    "openai>=2.43.0",
+    "pillow>=12.2.0",
+    "python-dotenv>=1.2.2",
+    "qwen-vl-utils>=0.0.14",
+    "safetensors>=0.8.0",
+    "torch>=2.11.0",
+    "torchvision>=0.26.0",
+    "transformers>=5.12.1",
+]
+
+[tool.uv]
+index-strategy = "unsafe-best-match"
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu128" }
+torchvision = { index = "pytorch-cu128" }
